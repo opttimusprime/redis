@@ -16,7 +16,7 @@ pipeline {
     }
 
     environment {
-        AWS_REGION = 'us-east-1'
+        AWS_REGION = 'ap-southeast-2'
         EKS_CLUSTER_NAME = 'roboshop-dev-eks'
         NAMESPACE = 'redis'
         RELEASE_NAME = 'redis'
